@@ -1,5 +1,5 @@
 import axios from "axios";
-import { Message } from "../types/message";
+
 
 export const sendQuery = async (query: string): Promise<string> => {
   try {
